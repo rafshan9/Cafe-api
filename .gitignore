@@ -1,0 +1,7 @@
+# Database Files
+instance/
+*.db
+
+# Python Environment Files
+venv/
+__pycache__/
